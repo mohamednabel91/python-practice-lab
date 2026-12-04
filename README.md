@@ -3,8 +3,6 @@
 Small command-line Python programs built while practising core Python:
 loops, functions, input validation, randomness and clean project structure.
 
-> **بالعربي:** برامج Python صغيرة تعمل من سطر الأوامر، اتعملت للتدريب على أساسيات
-> اللغة: الحلقات، والدوال، والتحقق من إدخال المستخدم، والعشوائية، وتنظيم المشروع.
 
 ## Projects
 
@@ -42,7 +40,6 @@ python password_generator/password_generator.py
 python rock_paper_scissors/rock_paper_scissors.py
 ```
 
-> **ملحوظة:** البرامج بتستخدم emoji؛ لو ظهرت رموز غريبة في الـ terminal استخدم
 > PowerShell 7 أو Windows Terminal.
 
 ## Tests and Code Quality
