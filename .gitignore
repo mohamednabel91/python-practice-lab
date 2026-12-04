@@ -35,3 +35,7 @@ Desktop.ini
 # Temporary files
 *.tmp
 *.bak
+
+# To-Do List data (personal tasks, never commit)
+tasks.json
+tasks.backup-*.json

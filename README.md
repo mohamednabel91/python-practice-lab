@@ -41,6 +41,19 @@ A match against the computer, first to 3 wins:
 * Keeps the score round by round and shows the final result
 * Handles text or out-of-range input without crashing
 
+### 4. To-Do List 📝
+
+(`todo_list/todo_list.py`)
+
+A small task manager that keeps your list between runs:
+
+* Add, view, complete and delete tasks from a numbered menu
+* Saves to `tasks.json` next to the script after every change
+* Records when each task was created and when it was finished
+* Shows pending tasks first, newest at the top
+* If `tasks.json` gets corrupted, it is moved to a dated backup instead of being overwritten
+* Skips broken records in the file instead of crashing
+
 ---
 
 ## 🧠 Concepts Practiced
@@ -50,6 +63,8 @@ A match against the computer, first to 3 wins:
 * Input validation and defensive checks
 * `random` vs `secrets` and when each one fits
 * Raising exceptions (`ValueError`) for invalid arguments
+* Reading and writing JSON files, and recovering from bad data
+* Working with dates (`datetime`, ISO strings, display formats)
 * Unit testing with `pytest` (`parametrize`, `monkeypatch`, `capsys`)
 * Linting and formatting with Ruff
 
@@ -63,6 +78,7 @@ Python 3.12 or newer:
 python hangman/hangman.py
 python password_generator/password_generator.py
 python rock_paper_scissors/rock_paper_scissors.py
+python todo_list/todo_list.py
 ```
 
 Run the tests:
