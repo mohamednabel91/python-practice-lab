@@ -33,13 +33,10 @@ def get_password_length() -> int:
 
 
 def generate_password(length: int) -> str:
-    """Return a random password of exactly ``length`` characters.
+    """Return a random password with exactly `length` characters.
 
-    The password always contains at least one lowercase letter, one uppercase
-    letter, one digit and one punctuation character.
-
-    Raises:
-        ValueError: If ``length`` is outside MIN_LENGTH..MAX_LENGTH.
+    Every password has at least one lowercase letter, one uppercase letter,
+    one digit and one symbol. Raises ValueError if the length is out of range.
     """
     if not MIN_LENGTH <= length <= MAX_LENGTH:
         raise ValueError(

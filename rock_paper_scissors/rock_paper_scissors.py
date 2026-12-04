@@ -4,7 +4,6 @@
 # Description : Interactive CLI Rock, Paper, Scissors game (first to 3 wins).
 # Author      : Mohamed Nabel
 # GitHub      : https://github.com/mohamednabel91
-# cspell:ignore Nabel
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
