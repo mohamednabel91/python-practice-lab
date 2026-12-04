@@ -1,0 +1,40 @@
+# ==============================
+# Ruff
+# ==============================
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = [".venv", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+# ==============================
+# Pytest
+# ==============================
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+
+# ==============================
+# Coverage
+# ==============================
+
+[tool.coverage.run]
+source = ["hangman", "password_generator", "rock_paper_scissors"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
