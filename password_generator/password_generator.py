@@ -20,10 +20,14 @@ def get_password_length() -> int:
             f"📏 Enter the desired password length "
             f"(minimum {MIN_LENGTH} and maximum {MAX_LENGTH}): "
         ).strip()
-        if not user_input.isdigit():
+        try:
+            password_length = int(user_input) if user_input.isdecimal() else None
+        except ValueError:
+            password_length = None
+
+        if password_length is None:
             print("⚠️  Please enter a valid number.")
         else:
-            password_length = int(user_input)
             if password_length < MIN_LENGTH:
                 print(f"❌ Password length must be at least {MIN_LENGTH} characters.")
             elif password_length > MAX_LENGTH:

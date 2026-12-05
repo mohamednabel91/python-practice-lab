@@ -15,7 +15,7 @@ A word guessing game with programming-related words:
 
 * Picks a random word from a built-in list
 * Shows the hangman drawing step by step, with 7 wrong guesses allowed
-* Rejects numbers, symbols and letters you already tried
+* Accepts English letters (A-Z); invalid or repeated guesses do not cost a life
 * Lists the wrong letters so far
 * Lets you play another round when the game ends
 
@@ -81,13 +81,21 @@ python rock_paper_scissors/rock_paper_scissors.py
 python todo_list/todo_list.py
 ```
 
-Run the tests:
+Set up the development tools (not needed to run the programs):
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install pytest ruff
+python -m pip install -r requirements-dev.txt
+```
+
+Run the checks from the project root:
+
+```powershell
 python -m pytest
+python -m ruff check .
+python -m ruff format --check .
+python -m pytest --cov --cov-report=term-missing
 ```
 
 ---

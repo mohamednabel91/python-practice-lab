@@ -66,7 +66,13 @@ def format_datetime(dt_str: str) -> str:
 
 def clean_task(task) -> dict | None:
     """Return a usable task dict, or None if the record can't be used."""
-    if not isinstance(task, dict) or not str(task.get("task", "")).strip():
+    if not isinstance(task, dict):
+        return None
+    task_text = task.get("task")
+    done = task.get("done", False)
+    if not isinstance(task_text, str) or not task_text.strip():
+        return None
+    if not isinstance(done, bool):
         return None
     create_time = task.get("create_time")
     if not isinstance(create_time, str) or not create_time:
@@ -75,8 +81,8 @@ def clean_task(task) -> dict | None:
     if not isinstance(complete_time, str):
         complete_time = None
     return {
-        "task": str(task["task"]).strip(),
-        "done": bool(task.get("done", False)),
+        "task": task_text.strip(),
+        "done": done,
         "create_time": create_time,
         "complete_time": complete_time,
     }

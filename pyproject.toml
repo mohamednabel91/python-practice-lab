@@ -32,7 +32,7 @@ addopts = "-v --strict-markers"
 # ==============================
 
 [tool.coverage.run]
-source = ["hangman", "password_generator", "rock_paper_scissors"]
+source = ["hangman", "password_generator", "rock_paper_scissors", "todo_list"]
 branch = true
 
 [tool.coverage.report]

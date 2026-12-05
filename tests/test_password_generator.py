@@ -35,7 +35,7 @@ def test_passwords_are_random():
 
 
 def test_get_password_length_retries_until_valid(monkeypatch, capsys):
-    answers = iter(["abc", "5", "100", "12"])
+    answers = iter(["abc", "\u00b2", "9" * 5000, "5", "100", "\u0661\u0662"])
     monkeypatch.setattr("builtins.input", lambda _prompt: next(answers))
 
     assert get_password_length() == 12

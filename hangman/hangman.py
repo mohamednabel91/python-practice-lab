@@ -109,8 +109,8 @@ def play_round() -> None:
 
         guess = input("Guess a letter: ").strip().lower()
 
-        if len(guess) != 1 or not guess.isalpha():
-            print("Please enter a single valid letter.")
+        if len(guess) != 1 or not "a" <= guess <= "z":
+            print("Please enter a single English letter (A-Z).")
             continue
 
         if guess in guessed_letters:
