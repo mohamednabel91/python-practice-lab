@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""CLI task manager with JSON storage and timestamps."""
+
 import json
 import os
 from datetime import datetime

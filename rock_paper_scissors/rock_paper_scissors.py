@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Interactive CLI Rock, Paper, Scissors game (first to 3 wins)."""
+
 import time
 from random import choice
 

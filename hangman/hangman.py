@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Interactive CLI word guessing game."""
+
 from random import choice
 
 GUESS_WORDS = [

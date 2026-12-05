@@ -1,3 +1,14 @@
+# =============================================================================
+# Project     : Password Generator
+# File        : test_password_generator.py
+# Description : Tests for password generation and length input.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
+"""Tests for password generation and length input."""
+
 from string import ascii_lowercase, ascii_uppercase, digits, punctuation
 
 import pytest

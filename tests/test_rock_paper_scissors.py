@@ -1,3 +1,14 @@
+# =============================================================================
+# Project     : Rock, Paper, Scissors
+# File        : test_rock_paper_scissors.py
+# Description : Tests for round results, match end and invalid input.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
+"""Tests for round results, match end and invalid input."""
+
 import pytest
 
 from rock_paper_scissors import rock_paper_scissors as rps

@@ -6,6 +6,9 @@
 # GitHub      : https://github.com/mohamednabel91
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
+
+"""Generates secure random passwords."""
+
 from secrets import SystemRandom, choice
 from string import ascii_lowercase, ascii_uppercase, digits, punctuation
 

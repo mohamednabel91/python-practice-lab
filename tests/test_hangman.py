@@ -1,3 +1,14 @@
+# =============================================================================
+# Project     : Hangman Game
+# File        : test_hangman.py
+# Description : Tests for guess handling and lives in Hangman.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
+"""Tests for guess handling and lives in Hangman."""
+
 import pytest
 
 from hangman import hangman
