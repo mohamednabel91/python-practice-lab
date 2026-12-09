@@ -32,7 +32,6 @@ Generates strong random passwords from the terminal:
 * Uses the secrets module for cryptographically secure password generation
 * Covered by unit tests (tests/test_password_generator.py)
 
-
 ### 3. Rock, Paper, Scissors
 
 (`rock_paper_scissors/rock_paper_scissors.py`)
