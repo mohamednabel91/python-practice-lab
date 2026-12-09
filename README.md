@@ -25,10 +25,13 @@ A word guessing game with programming-related words:
 
 Generates strong random passwords from the terminal:
 
-* Length between 8 and 64 characters, checked before generating
-* Every password has at least one lowercase letter, one uppercase letter, one digit and one symbol
-* Uses the `secrets` module instead of `random`, so the output is safe to use as a real password
-* Covered by unit tests (`tests/test_password_generator.py`)
+* Length between 8 and 64 characters with input validation
+* Handles invalid input gracefully without crashing
+* Supports KeyboardInterrupt (Ctrl+C) and EOF input termination
+* Every password contains at least one lowercase letter, one uppercase letter, one digit and one symbol
+* Uses the secrets module for cryptographically secure password generation
+* Covered by unit tests (tests/test_password_generator.py)
+
 
 ### 3. Rock, Paper, Scissors
 
