@@ -1,5 +1,7 @@
 # Python Practice Lab 🎮
 
+[![tests](https://github.com/mohamednabel91/python-practice-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/python-practice-lab/actions/workflows/tests.yml)
+
 Small command-line games and tools I build to practise Python outside my main learning track.
 Each one is short, runs in the terminal, and needs nothing beyond Python itself.
 
@@ -99,6 +101,12 @@ python -m ruff check .
 python -m ruff format --check .
 python -m pytest --cov --cov-report=term-missing
 ```
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
