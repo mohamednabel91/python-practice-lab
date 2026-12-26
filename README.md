@@ -1,4 +1,4 @@
-# Python Practice Lab 🎮
+# Python Practice Lab 🎮 | v1.0.0
 
 [![tests](https://github.com/mohamednabel91/python-practice-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/python-practice-lab/actions/workflows/tests.yml)
 
@@ -101,6 +101,24 @@ python -m ruff check .
 python -m ruff format --check .
 python -m pytest --cov --cov-report=term-missing
 ```
+
+---
+
+## What's New in v1.0.0
+
+* Hangman: Guess a programming word before you run out of seven lives.
+* Password Generator: Use `secrets` to generate passwords from 8 to 64 characters long.
+* Rock, Paper, Scissors: Play against the computer until one of you wins three rounds.
+* To-Do List: Add, view, complete and delete tasks saved in `tasks.json`.
+* Tests: Each program has its own `pytest` file in `tests/`. The game tests cover invalid guesses and round results. The password tests check length and character types. The To-Do List tests cover loading tasks, skipping invalid records and backing up malformed JSON.
+* GitHub Actions: On every push to `main` and every pull request, the workflow runs `ruff check`, `ruff format --check` and `pytest` on Windows and Ubuntu with Python 3.12 and the latest Python 3.x.
+* License: The project uses the MIT License.
+
+---
+
+## Version History
+
+* 1.0.0 - First numbered release of all four command-line programs.
 
 ---
 
